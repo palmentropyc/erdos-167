@@ -1,0 +1,42 @@
+== arithmetic of the pairs (n,e)
+n <= -4chi-2 for -60<=chi<=-1: True
+chi -1 pairs with n>=13 left: []
+chi -2 pairs with n>=13 left: []
+chi -3 pairs with n>=13 left: []
+chi -4 pairs with n>=13 left: [(13, 46), (14, 49)]
+(13, 46) faces 29 non-triangles <= 5 nu >= 9 cut needed 28
+(14, 49) faces 31 non-triangles <= 5 nu >= 10 cut needed 29
+average degree > 15/2, chi -4, n>=12: [(12, 46), (12, 47), (12, 48), (13, 49), (13, 50), (13, 51), (14, 53), (14, 54), (15, 57)] left: []
+average degree > 1831/233, chi >= -4: [(-3, 9, 36), (-4, 9, 36), (-4, 10, 40), (-4, 10, 41), (-4, 10, 42), (-4, 11, 44), (-4, 11, 45), (-4, 12, 48)] tau < 2nu not shown by Lemma 4 and (E): [(-4, 9, 36)]
+== high-vertex types (Step 1)
+types with excess 0: [(9, 3, 0, 0)]  types with excess in (0,1]: 30  smallest positive excess 1/6
+SURVIVOR highs ((10, 4, 0, 0), (10, 4, 0, 0), (10, 4, 0, 0)) n5,n6,nthin = (4, 0, 0) total excess 1
+SURVIVOR highs ((8, 0, 3, 0), (8, 0, 3, 0), (8, 0, 3, 0), (8, 0, 3, 0)) n5,n6,nthin = (0, 3, 0) total excess 1
+SURVIVOR highs ((9, 2, 0, 3), (9, 2, 0, 3), (9, 2, 0, 3), (9, 2, 0, 3), (9, 2, 0, 3), (9, 2, 0, 3)) n5,n6,nthin = (4, 0, 3) total excess 1
+exactly the three expected survivors: True
+== Lemma A certificates
+labelled configurations 83070 failures 0
+damaged certificate accepted: False
+== test of Lemma 4 on random embeddings
+embeddings 200 Euler characteristics {-6: 67, -4: 53, -2: 80} smallest alpha/|D| 0.4167
+== n=8, complement with at most 0 edges
+n 8 edges of G 28 .. 28 graphs 1 expected 1 per-edge-count match True
+n 8 edges of G 28 .. 28 graphs 1 expected 1 per-edge-count match True
+== n=9, complement with at most 4 edges
+n 9 edges of G 32 .. 36 graphs 20 expected 20 per-edge-count match True
+n 9 edges of G 32 .. 36 graphs 20 expected 20 per-edge-count match True
+== n=10, complement with at most 10 edges
+n 10 edges of G 35 .. 45 graphs 4577 expected 4577 per-edge-count match True
+n 10 edges of G 35 .. 45 graphs 4577 expected 4577 per-edge-count match True
+== n=11, complement with at most 16 edges
+n 11 edges of G 39 .. 55 graphs 1850130 expected 1850130 per-edge-count match True
+n 11 edges of G 39 .. 55 graphs 1850130 expected 1850130 per-edge-count match True
+== control: with |X| <= |S| instead of 2|S| both checkers must complain
+== control: a generator that stops early must be noticed (two FAILED lines expected)
+FAILED n=10 part 0/1: the two checkers read different numbers of graphs
+part.sh: line 6: 75733 Killed: 9               perl -e 'alarm shift; exec @ARGV or die "exec failed"' "$TL" "$@"
+FAILED n=10 part 0/1: geng stopped with status 137
+== n=12, complement with at most 24 edges, parts: 0
+SUMMARY graphs=84102577 geng=84102577 secondpass=47848 HARD=0 VERIFYFAIL=0 cpu=35.6
+n=12 graphs=84102577 second=0 notcertified=0
+ALL CHECKS PASSED

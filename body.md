@@ -1,0 +1,25 @@
+**Statement.** ν(G) is the largest number of edge-disjoint triangles of a graph G, τ(G) the least number of edges meeting all its triangles. Problem 167 (Tuza) asks whether τ(G) ≤ 2ν(G) for every G.
+
+**Known.** Puleo (arXiv:1308.2211) proved it when every subgraph has average degree below 7. The paper deduces that a smallest counterexample of orientable genus γ ≥ 2 has at most 12(γ−1) = −6χ vertices, and settles genus 2 by computer. Preprints and notes of 2026: Δ ≤ 10 (Kandasamy, arXiv:2610.15269), which contains all graphs on at most 11 vertices; maximum average degree ≤ 15/2 (Zenodo 10.5281/zenodo.24429313); maximum average degree ≤ 1831/233 (Tuza_Sparse in github.com/shiruilin2026/tuza-conjecture, whose README asks for independent verification). Submission 356dmt here is a census through 11 vertices. We found no earlier statement for genus 3 or for non-orientable surfaces of negative Euler characteristic.
+
+*Conditional consequences.* The proof of the 15/2 preprint shows that a minimal counterexample has average degree above 15/2, hence at most −4χ − 1 vertices on a surface of Euler characteristic χ, one more than Result 2. If that preprint is correct, χ = −3 follows from it and Kandasamy's theorem, and χ = −4 from it, Lemma 4 of PROOF.md and the 11-vertex census. The density bound of the repository, if correct, would also give χ = −4 with Lemma 4. The proofs here use none of the 2026 work.
+
+**Result (partial; the conjecture stays open).**
+
+1. τ ≤ 2ν for every graph on at most 12 vertices.
+2. A minimal counterexample that embeds in a closed surface of Euler characteristic χ has at most −4χ − 2 vertices. (Puleo: −6χ, for orientable surfaces; the 15/2 preprint, through its proof: −4χ − 1.)
+3. τ ≤ 2ν for every graph, with any number of vertices, that embeds in a closed surface of Euler characteristic at least −4: orientable genus ≤ 3, non-orientable genus ≤ 6.
+
+**Method.** Let G be a minimal counterexample with n vertices and e edges. Puleo's lemmas give minimum degree ≥ 5 and 2e ≥ 7n, so n ≥ 8.
+
+*Part 1.* For n = 12 this leaves the graphs whose complement has at most 24 edges, 3,123,639,542 in all; for n = 8 to 11 there are 1, 20, 4577 and 1,850,130. For each one the program finds edge-disjoint triangles S and a 2-colouring of the vertices with at most 2|S| monochromatic edges; those edges meet every triangle.
+
+*Part 2.* Embed G with disc faces; from here χ is the Euler characteristic of that embedding, which is at least that of the given surface. All but at most t = 3n − 3χ − e faces are triangles. Let D be the graph of triangular faces, adjacent when they share an edge. Its maximum degree is at most 3, and minimum degree ≥ 5 in G makes it simple and triangle-free. Cames van Batenburg, Goedgebeur and Joret (arXiv:1911.12471) proved that such a graph has an independent set of at least 3/8 of its vertices unless it contains one of six graphs. Three of the six are cubic: they would be the whole surface, which forces n ≤ 9, covered by Part 1. The other three are excluded by counting face changes around a vertex. Independent faces are edge-disjoint triangles, so ν ≥ 3(e − n + χ − t)/8. Edwards' bound on cuts gives τ ≤ e/2 − (n−1)/4. Comparing the two gives n ≤ −4χ − 2.
+
+*Part 3.* With χ = −4 and n ≥ 13 only (n, e) = (13, 46) and (14, 49) survive. There 2e − 7n ≤ 1, so Puleo's discharging is almost tight, and a short case analysis shows that all degrees are at least 7. One step uses 43 explicit reducibility certificates. In a maximum cut every vertex then has at least 4 crossing edges, so the cut has at least 28 edges for n = 13. For n = 14 the graph is 7-regular and the cut has at least 29, since 28 would need a 3-regular graph on 7 vertices. This gives τ ≤ 18 ≤ 2ν and τ ≤ 20 ≤ 2ν.
+
+**How to check.** `run_all.sh` needs Python 3, perl, a C/C++ compiler and nauty 2.9.3. The short run (about 2 minutes) covers n ≤ 11 and one part in 40 of n = 12. `FULL=1` repeats the whole 12-vertex sweep with two separately written checkers (about 54 CPU minutes, 12 minutes with JOBS=4). The two checkers must read the same number of graphs in every part, and the number of graphs for every number of edges is compared with Pólya's formula; for n = 12 this last comparison needs `FULL=1`. Controls: asking for |X| ≤ |S| makes both checkers fail, a damaged certificate is rejected, and a graph generator that stops early is noticed. The proof is in PROOF.md.
+
+**What is not ours.** Puleo's reducible sets, lemmas and discharging; the 3/8 theorem; Edwards' cut bound; nauty. Independent sets of the dual graph were used as triangle packings for planar triangulations by Botler, Fernandes and Gutiérrez (arXiv:2002.07925, Lemma 4.4).
+
+**Status.** PARTIAL. Parts 2 and 3 are written proofs that rely on the cited theorems and on finite checks. Part 1 is a computation. Claude Opus 5.6 in Claude Code wrote proof, code and text at the request of Daniel Seijo. No human mathematician has checked it, and it is not formalised. For Euler characteristic −5 the same bounds leave 13 pairs (n, e) undecided, and for −6 (genus 4) 37.

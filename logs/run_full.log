@@ -1,0 +1,123 @@
+== arithmetic of the pairs (n,e)
+n <= -4chi-2 for -60<=chi<=-1: True
+chi -1 pairs with n>=13 left: []
+chi -2 pairs with n>=13 left: []
+chi -3 pairs with n>=13 left: []
+chi -4 pairs with n>=13 left: [(13, 46), (14, 49)]
+(13, 46) faces 29 non-triangles <= 5 nu >= 9 cut needed 28
+(14, 49) faces 31 non-triangles <= 5 nu >= 10 cut needed 29
+average degree > 15/2, chi -4, n>=12: [(12, 46), (12, 47), (12, 48), (13, 49), (13, 50), (13, 51), (14, 53), (14, 54), (15, 57)] left: []
+average degree > 1831/233, chi >= -4: [(-3, 9, 36), (-4, 9, 36), (-4, 10, 40), (-4, 10, 41), (-4, 10, 42), (-4, 11, 44), (-4, 11, 45), (-4, 12, 48)] tau < 2nu not shown by Lemma 4 and (E): [(-4, 9, 36)]
+== high-vertex types (Step 1)
+types with excess 0: [(9, 3, 0, 0)]  types with excess in (0,1]: 30  smallest positive excess 1/6
+SURVIVOR highs ((10, 4, 0, 0), (10, 4, 0, 0), (10, 4, 0, 0)) n5,n6,nthin = (4, 0, 0) total excess 1
+SURVIVOR highs ((8, 0, 3, 0), (8, 0, 3, 0), (8, 0, 3, 0), (8, 0, 3, 0)) n5,n6,nthin = (0, 3, 0) total excess 1
+SURVIVOR highs ((9, 2, 0, 3), (9, 2, 0, 3), (9, 2, 0, 3), (9, 2, 0, 3), (9, 2, 0, 3), (9, 2, 0, 3)) n5,n6,nthin = (4, 0, 3) total excess 1
+exactly the three expected survivors: True
+== Lemma A certificates
+labelled configurations 83070 failures 0
+damaged certificate accepted: False
+== test of Lemma 4 on random embeddings
+embeddings 200 Euler characteristics {-6: 67, -4: 53, -2: 80} smallest alpha/|D| 0.4167
+== n=8, complement with at most 0 edges
+n 8 edges of G 28 .. 28 graphs 1 expected 1 per-edge-count match True
+n 8 edges of G 28 .. 28 graphs 1 expected 1 per-edge-count match True
+== n=9, complement with at most 4 edges
+n 9 edges of G 32 .. 36 graphs 20 expected 20 per-edge-count match True
+n 9 edges of G 32 .. 36 graphs 20 expected 20 per-edge-count match True
+== n=10, complement with at most 10 edges
+n 10 edges of G 35 .. 45 graphs 4577 expected 4577 per-edge-count match True
+n 10 edges of G 35 .. 45 graphs 4577 expected 4577 per-edge-count match True
+== n=11, complement with at most 16 edges
+n 11 edges of G 39 .. 55 graphs 1850130 expected 1850130 per-edge-count match True
+n 11 edges of G 39 .. 55 graphs 1850130 expected 1850130 per-edge-count match True
+== control: with |X| <= |S| instead of 2|S| both checkers must complain
+== control: a generator that stops early must be noticed (two FAILED lines expected)
+FAILED n=10 part 0/1: the two checkers read different numbers of graphs
+part.sh: line 6: 81445 Killed: 9               perl -e 'alarm shift; exec @ARGV or die "exec failed"' "$TL" "$@"
+FAILED n=10 part 0/1: geng stopped with status 137
+== n=12, complement with at most 24 edges, parts: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39
+SUMMARY graphs=84102577 geng=84102577 secondpass=47848 HARD=0 VERIFYFAIL=0 cpu=36.8
+n=12 graphs=84102577 second=0 notcertified=0
+SUMMARY graphs=102275646 geng=102275646 secondpass=76417 HARD=0 VERIFYFAIL=0 cpu=45.0
+n=12 graphs=102275646 second=58 notcertified=0
+SUMMARY graphs=56165123 geng=56165123 secondpass=56383 HARD=0 VERIFYFAIL=0 cpu=24.8
+n=12 graphs=56165123 second=0 notcertified=0
+SUMMARY graphs=58355092 geng=58355092 secondpass=34451 HARD=0 VERIFYFAIL=0 cpu=25.9
+n=12 graphs=58355092 second=3 notcertified=0
+SUMMARY graphs=98838103 geng=98838103 secondpass=90432 HARD=0 VERIFYFAIL=0 cpu=43.1
+n=12 graphs=98838103 second=11 notcertified=0
+SUMMARY graphs=68709400 geng=68709400 secondpass=49922 HARD=0 VERIFYFAIL=0 cpu=30.4
+n=12 graphs=68709400 second=30 notcertified=0
+SUMMARY graphs=85469334 geng=85469334 secondpass=47504 HARD=0 VERIFYFAIL=0 cpu=37.5
+n=12 graphs=85469334 second=3 notcertified=0
+SUMMARY graphs=94973335 geng=94973335 secondpass=125050 HARD=0 VERIFYFAIL=0 cpu=41.9
+n=12 graphs=94973335 second=135 notcertified=0
+SUMMARY graphs=91177381 geng=91177381 secondpass=125590 HARD=0 VERIFYFAIL=0 cpu=40.9
+n=12 graphs=91177381 second=168 notcertified=0
+SUMMARY graphs=71976632 geng=71976632 secondpass=80702 HARD=0 VERIFYFAIL=0 cpu=31.9
+n=12 graphs=71976632 second=375 notcertified=0
+SUMMARY graphs=126355332 geng=126355332 secondpass=96465 HARD=0 VERIFYFAIL=0 cpu=55.0
+n=12 graphs=126355332 second=71 notcertified=0
+SUMMARY graphs=85159570 geng=85159570 secondpass=121121 HARD=0 VERIFYFAIL=0 cpu=37.6
+n=12 graphs=85159570 second=211 notcertified=0
+SUMMARY graphs=120880155 geng=120880155 secondpass=119950 HARD=0 VERIFYFAIL=0 cpu=53.3
+n=12 graphs=120880155 second=342 notcertified=0
+SUMMARY graphs=162569565 geng=162569565 secondpass=167570 HARD=0 VERIFYFAIL=0 cpu=70.2
+n=12 graphs=162569565 second=301 notcertified=0
+SUMMARY graphs=98965406 geng=98965406 secondpass=94261 HARD=0 VERIFYFAIL=0 cpu=42.9
+n=12 graphs=98965406 second=0 notcertified=0
+SUMMARY graphs=72084920 geng=72084920 secondpass=45757 HARD=0 VERIFYFAIL=0 cpu=31.5
+n=12 graphs=72084920 second=15 notcertified=0
+SUMMARY graphs=62341329 geng=62341329 secondpass=43138 HARD=0 VERIFYFAIL=0 cpu=27.9
+n=12 graphs=62341329 second=3 notcertified=0
+SUMMARY graphs=66014361 geng=66014361 secondpass=80812 HARD=0 VERIFYFAIL=0 cpu=30.1
+n=12 graphs=66014361 second=0 notcertified=0
+SUMMARY graphs=63179237 geng=63179237 secondpass=97955 HARD=0 VERIFYFAIL=0 cpu=29.2
+n=12 graphs=63179237 second=171 notcertified=0
+SUMMARY graphs=87603493 geng=87603493 secondpass=100701 HARD=0 VERIFYFAIL=0 cpu=39.7
+n=12 graphs=87603493 second=64 notcertified=0
+SUMMARY graphs=49414047 geng=49414047 secondpass=62497 HARD=0 VERIFYFAIL=0 cpu=23.4
+n=12 graphs=49414047 second=479 notcertified=0
+SUMMARY graphs=79656488 geng=79656488 secondpass=82335 HARD=0 VERIFYFAIL=0 cpu=36.5
+n=12 graphs=79656488 second=483 notcertified=0
+SUMMARY graphs=90316868 geng=90316868 secondpass=124980 HARD=0 VERIFYFAIL=0 cpu=41.2
+n=12 graphs=90316868 second=149 notcertified=0
+SUMMARY graphs=61332319 geng=61332319 secondpass=37640 HARD=0 VERIFYFAIL=0 cpu=28.2
+n=12 graphs=61332319 second=4 notcertified=0
+SUMMARY graphs=57589561 geng=57589561 secondpass=59910 HARD=0 VERIFYFAIL=0 cpu=26.8
+n=12 graphs=57589561 second=5 notcertified=0
+SUMMARY graphs=71868420 geng=71868420 secondpass=66695 HARD=0 VERIFYFAIL=0 cpu=32.4
+n=12 graphs=71868420 second=17 notcertified=0
+SUMMARY graphs=74330445 geng=74330445 secondpass=64850 HARD=0 VERIFYFAIL=0 cpu=33.3
+n=12 graphs=74330445 second=349 notcertified=0
+SUMMARY graphs=57012350 geng=57012350 secondpass=97335 HARD=0 VERIFYFAIL=0 cpu=25.6
+n=12 graphs=57012350 second=1914 notcertified=0
+SUMMARY graphs=76910430 geng=76910430 secondpass=69672 HARD=0 VERIFYFAIL=0 cpu=33.9
+n=12 graphs=76910430 second=722 notcertified=0
+SUMMARY graphs=102103945 geng=102103945 secondpass=150758 HARD=0 VERIFYFAIL=0 cpu=44.2
+n=12 graphs=102103945 second=20 notcertified=0
+SUMMARY graphs=36538431 geng=36538431 secondpass=37339 HARD=0 VERIFYFAIL=0 cpu=16.7
+n=12 graphs=36538431 second=0 notcertified=0
+SUMMARY graphs=48144203 geng=48144203 secondpass=48001 HARD=0 VERIFYFAIL=0 cpu=21.3
+n=12 graphs=48144203 second=4 notcertified=0
+SUMMARY graphs=83259831 geng=83259831 secondpass=50979 HARD=0 VERIFYFAIL=0 cpu=36.2
+n=12 graphs=83259831 second=0 notcertified=0
+SUMMARY graphs=62674979 geng=62674979 secondpass=82848 HARD=0 VERIFYFAIL=0 cpu=27.6
+n=12 graphs=62674979 second=19 notcertified=0
+SUMMARY graphs=83111125 geng=83111125 secondpass=89486 HARD=0 VERIFYFAIL=0 cpu=36.2
+n=12 graphs=83111125 second=115 notcertified=0
+SUMMARY graphs=48982108 geng=48982108 secondpass=48299 HARD=0 VERIFYFAIL=0 cpu=22.0
+n=12 graphs=48982108 second=1 notcertified=0
+SUMMARY graphs=86778475 geng=86778475 secondpass=64283 HARD=0 VERIFYFAIL=0 cpu=38.1
+n=12 graphs=86778475 second=1 notcertified=0
+SUMMARY graphs=68611825 geng=68611825 secondpass=56662 HARD=0 VERIFYFAIL=0 cpu=30.2
+n=12 graphs=68611825 second=7 notcertified=0
+SUMMARY graphs=57543650 geng=57543650 secondpass=60720 HARD=0 VERIFYFAIL=0 cpu=25.2
+n=12 graphs=57543650 second=0 notcertified=0
+SUMMARY graphs=70264051 geng=70264051 secondpass=100725 HARD=0 VERIFYFAIL=0 cpu=30.4
+n=12 graphs=70264051 second=33 notcertified=0
+n 12 edges of G 42 .. 66 graphs 3123639542 expected 3123639542 per-edge-count match True
+n 12 edges of G 42 .. 66 graphs 3123639542 expected 3123639542 per-edge-count match True
+ALL CHECKS PASSED
+exit 0
