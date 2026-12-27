@@ -27,7 +27,7 @@ grep -q "NOT CERTIFIED" "$W/8.ctl" || { echo "control B stopped for another reas
 echo "== control: a generator that stops early must be noticed (two FAILED lines expected)"
 printf '#!/bin/sh\n"$NAUTY/geng" "$@" | head -n 1000\n' > "$W/cut"; printf '#!/bin/sh\n"$NAUTY/geng" "$@" | head -n 1000\nkill -9 $$\n' > "$W/die"
 chmod +x "$W/cut" "$W/die"; mkdir "$W/c"; cp "$W/A" "$W/B" "$W/c"
-for g in cut die; do if W="$W/c" GENG="$W/$g" sh part.sh 10 $(maxe 10) 0 1; then echo "control '$g' was not noticed"; exit 1; fi; done
+for g in cut die; do if GENG="$W/$g" W="$W/c" sh part.sh 10 $(maxe 10) 0 1; then echo "control '$g' was not noticed"; exit 1; fi; done
 if [ "$FULL" = 1 ]; then PARTS=$(seq 0 39); else PARTS=0; fi; M=$(maxe 12)
 echo "== n=12, complement with at most $M edges, parts: $(echo $PARTS)"
 for i in $PARTS; do echo "$i"; done | xargs -P "$JOBS" -I{} sh part.sh 12 $M {} 40
